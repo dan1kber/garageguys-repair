@@ -48,7 +48,14 @@ Plans:
   3. A trust bar shows years in business, "Licensed & Insured" badge with CA license number, and a star rating with review count attributed to Google; three customer review excerpts with name, neighborhood, and outcome are visible
   4. On a 375px mobile viewport, all sections stack correctly with no horizontal scroll, no clipped text, and a sticky "Call Now" button with a `tel:` link appears after scrolling past the hero
   5. No external font request is made to `fonts.googleapis.com`; the hero image renders via `next/image` with `loading="eager"` and `fetchPriority="high"`
-**Plans**: TBD
+**Plans**: 4 plans
+
+Plans:
+- [ ] 02-01-PLAN.md — CSS design tokens (globals.css) + Roboto/Roboto_Condensed font wiring (layout.tsx)
+- [ ] 02-02-PLAN.md — HeroSection component + public/hero.jpg stock photo sourcing
+- [ ] 02-03-PLAN.md — TrustBar, ServicesSection (6 cards), ReviewsSection, ServiceAreaSection, StickyMobileCTABar
+- [ ] 02-04-PLAN.md — page.tsx assembly + human visual verification checkpoint
+
 **UI hint**: yes
 
 ### Phase 3: Lead Capture & Notifications
@@ -82,7 +89,7 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. SEO Foundation | 4/4 | Complete | 2026-04-21 |
-| 2. Page Sections | 0/? | Not started | - |
+| 2. Page Sections | 0/4 | Not started | - |
 | 3. Lead Capture & Notifications | 0/? | Not started | - |
 | 4. Performance Gate | 0/? | Not started | - |
 

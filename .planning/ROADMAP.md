@@ -9,7 +9,7 @@
 
 ## Phases
 
-- [ ] **Phase 1: SEO Foundation** - Scaffold Next.js project; wire all SEO infrastructure so every deploy is crawlable from day one
+- [x] **Phase 1: SEO Foundation** - Scaffold Next.js project; wire all SEO infrastructure so every deploy is crawlable from day one
 - [ ] **Phase 2: Page Sections** - Build all visible static sections: hero, services, trust signals, service area, and mobile layout
 - [ ] **Phase 3: Lead Capture & Notifications** - Implement lead form with validation, email notification, and GA4 conversion tracking
 - [ ] **Phase 4: Performance Gate** - Audit Core Web Vitals, verify LCP and CLS targets, submit sitemap, pre-launch QA
@@ -34,7 +34,7 @@ Plans:
 - [x] 01-01-PLAN.md — Scaffold Next.js 15 + Tailwind v4 + lib/business.ts NAP data module
 - [x] 01-02-PLAN.md — app/layout.tsx metadata (title, OG, canonical) + app/page.tsx JSON-LD
 - [x] 01-03-PLAN.md — app/sitemap.ts + app/robots.ts (VERCEL_ENV gated)
-- [ ] 01-04-PLAN.md — OG image placeholder + vercel.json www redirect + phase verification
+- [x] 01-04-PLAN.md — OG image placeholder + vercel.json www redirect + phase verification
 
 **UI hint**: no
 
@@ -81,7 +81,7 @@ Plans:
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. SEO Foundation | 3/4 | In progress | - |
+| 1. SEO Foundation | 4/4 | Complete | 2026-04-21 |
 | 2. Page Sections | 0/? | Not started | - |
 | 3. Lead Capture & Notifications | 0/? | Not started | - |
 | 4. Performance Gate | 0/? | Not started | - |

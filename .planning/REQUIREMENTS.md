@@ -41,8 +41,8 @@
 - [ ] **FORM-03**: Submit button uses action-oriented label ("Get a Free Estimate" or "Call Me Back Now") — not "Submit"
 - [ ] **FORM-04**: Form shows loading state during submission; button disabled after click to prevent double-submit
 - [ ] **FORM-05**: Successful submission replaces form with inline thank-you confirmation message
-- [ ] **FORM-06**: Client-side Zod validation with error messages per field before submission
-- [ ] **FORM-07**: Server-side Zod validation in Route Handler before processing lead
+- [x] **FORM-06**: Client-side Zod validation with error messages per field before submission
+- [x] **FORM-07**: Server-side Zod validation in Route Handler before processing lead
 
 ### Notifications
 
@@ -122,8 +122,8 @@
 | FORM-03 | Phase 3 | Pending |
 | FORM-04 | Phase 3 | Pending |
 | FORM-05 | Phase 3 | Pending |
-| FORM-06 | Phase 3 | Pending |
-| FORM-07 | Phase 3 | Pending |
+| FORM-06 | Phase 3 | Complete |
+| FORM-07 | Phase 3 | Complete |
 | EMAIL-01 | Phase 3 | Pending |
 | EMAIL-02 | Phase 3 | Pending |
 | EMAIL-03 | Phase 3 | Pending |

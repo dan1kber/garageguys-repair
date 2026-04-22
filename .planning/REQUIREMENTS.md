@@ -1,0 +1,104 @@
+# Requirements — Garage Door Co Landing Page
+
+## v1 Requirements
+
+### SEO & Metadata
+
+- [ ] **SEO-01**: Page has keyword-first meta title (e.g. "Garage Door Repair Los Angeles & Orange County | [Company]") and meta description under 160 chars with local signal and CTA
+- [ ] **SEO-02**: LocalBusiness JSON-LD schema includes name, phone, address, areaServed (LA + OC cities), openingHours, serviceType, and CA contractor license number
+- [ ] **SEO-03**: `app/sitemap.ts` and `app/robots.ts` generated; production robots allows crawling; non-production robots blocks indexing
+- [ ] **SEO-04**: Canonical URL set; www vs non-www 301 redirect configured on Vercel
+- [ ] **SEO-05**: Open Graph meta tags (title, description, image) for social sharing
+- [ ] **SEO-06**: All page content server-rendered — `app/page.tsx` is never a Client Component
+
+### Hero & CTAs
+
+- [ ] **CTA-01**: H1 contains primary keyword ("Garage Door Repair in Los Angeles & Orange County") and is the first heading on the page
+- [ ] **CTA-02**: Sticky mobile CTA bar (full-width "Call Now" button with `tel:` link) appears after hero scroll on mobile viewports
+- [ ] **CTA-03**: Lead form is positioned in or immediately below the hero section (above the fold on desktop)
+- [ ] **CTA-04**: Hero image is optimized for LCP — served via `next/image` with `loading="eager"` and `fetchPriority="high"`
+
+### Services
+
+- [ ] **SVC-01**: Residential repair and spring/cable/panel replacement service card
+- [ ] **SVC-02**: New garage door installation (residential) service card
+- [ ] **SVC-03**: Garage door opener repair and installation service card
+- [ ] **SVC-04**: Commercial garage door service card
+- [ ] **SVC-05**: 24/7 emergency service card with prominent messaging
+- [ ] **SVC-06**: Service area section lists explicit LA and Orange County cities in server-rendered body text
+
+### Trust & Social Proof
+
+- [ ] **TRUST-01**: Star rating and review count displayed (e.g. "4.9 ★ (312 Google Reviews)") — Google-attributed
+- [ ] **TRUST-02**: Three customer review excerpts with name, neighborhood, and specific problem/outcome format
+- [ ] **TRUST-03**: Years in business badge prominently displayed in trust bar
+- [ ] **TRUST-04**: "Licensed & Insured" badge; company's CA contractor license number displayed and verifiable
+
+### Lead Form
+
+- [ ] **FORM-01**: Lead form collects exactly 3 fields: full name, phone number, service type (dropdown)
+- [ ] **FORM-02**: Form headline sets expectations: "Get a Free Estimate — We Call You Back Within 1 Hour"
+- [ ] **FORM-03**: Submit button uses action-oriented label ("Get a Free Estimate" or "Call Me Back Now") — not "Submit"
+- [ ] **FORM-04**: Form shows loading state during submission; button disabled after click to prevent double-submit
+- [ ] **FORM-05**: Successful submission replaces form with inline thank-you confirmation message
+- [ ] **FORM-06**: Client-side Zod validation with error messages per field before submission
+- [ ] **FORM-07**: Server-side Zod validation in Route Handler before processing lead
+
+### Email Notification
+
+- [ ] **EMAIL-01**: On form submit, company receives email with lead's name, phone, and service type
+- [ ] **EMAIL-02**: Email sent via Resend from a verified company domain (not Gmail/Yahoo)
+- [ ] **EMAIL-03**: Sending domain configured with SPF, DKIM, and DMARC records to ensure deliverability
+
+### Analytics & Tracking
+
+- [ ] **ANALYTICS-01**: Google Analytics 4 installed via `next/script` with `strategy="afterInteractive"`
+- [ ] **ANALYTICS-02**: Form submission tracked as a GA4 conversion event (for Google Ads optimization)
+- [ ] **ANALYTICS-03**: Google Search Console verified; sitemap submitted at launch
+
+### Performance
+
+- [ ] **PERF-01**: Lighthouse LCP < 2.5s on mobile
+- [ ] **PERF-02**: Lighthouse CLS < 0.1 (no layout shift from fonts or images)
+- [ ] **PERF-03**: Fonts loaded via `next/font` (eliminates external Google Fonts request and CLS)
+- [ ] **PERF-04**: Page is fully mobile-responsive at 375px viewport width
+
+---
+
+## v2 Requirements (Deferred)
+
+- Before/after photo gallery — content-dependent (requires real job photos)
+- Technician profiles — content-dependent
+- FAQ section with FAQ schema markup — conversion boost but not blocking
+- Spam/bot protection (Cloudflare Turnstile / honeypot) — add if spam becomes a problem
+- Vercel Analytics (Speed Insights) — nice-to-have; GA4 covers tracking needs in v1
+- Google Business Profile integration guidance — operational, not code
+- Chat widget — company must staff it; deferred
+- Multi-city landing pages (e.g. `/los-angeles`, `/orange-county`) — for deeper SEO coverage in v2
+
+---
+
+## Out of Scope
+
+- Online booking calendar — company handles scheduling via callback; too complex for v1
+- Instant quote calculator — form + callback is the model; calculator adds scope risk
+- Blog / content pages — single landing page only in v1
+- Customer portal or login — not relevant to lead gen model
+- Payment processing — not transacted online
+- Live chat — requires staffing; excluded
+- Multi-step form — 3 fields requires no steps
+
+---
+
+## Traceability
+
+| REQ-ID | Phase | Status |
+|--------|-------|--------|
+| SEO-01–06 | Phase 1 | — |
+| CTA-01–04 | Phase 2 | — |
+| SVC-01–06 | Phase 2 | — |
+| TRUST-01–04 | Phase 2 | — |
+| FORM-01–07 | Phase 3 | — |
+| EMAIL-01–03 | Phase 3 | — |
+| ANALYTICS-01–03 | Phase 3 | — |
+| PERF-01–04 | Phase 4 | — |

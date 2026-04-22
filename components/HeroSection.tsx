@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import LeadForm from './LeadForm'
 
 // Server Component — no 'use client'
 // CTA-01: H1 with primary keyword
@@ -47,17 +48,8 @@ export default function HeroSection() {
             </p>
           </div>
 
-          {/* Right column: Phase 2 static form placeholder
-              Phase 3 replaces this <div> with <LeadForm /> — keep this slot's dimensions */}
-          <div className="bg-surface border border-[#334155] rounded-lg p-6 lg:p-8">
-            <p className="font-heading text-xl font-bold text-text-primary">
-              Get a Free Estimate
-            </p>
-            <p className="text-sm text-text-muted mt-1">
-              We call you back within 1 hour
-            </p>
-            {/* Phase 3 lead form slots in here */}
-          </div>
+          {/* Right column: Lead form (Phase 3) */}
+          <LeadForm />
 
         </div>
       </div>

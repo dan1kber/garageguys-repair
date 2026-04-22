@@ -1,5 +1,18 @@
 import type { Metadata } from 'next'
+import { Roboto, Roboto_Condensed } from 'next/font/google'
 import './globals.css'
+
+const roboto = Roboto({
+  subsets: ['latin'],
+  variable: '--font-roboto',
+  display: 'swap',
+})
+
+const robotoCondensed = Roboto_Condensed({
+  subsets: ['latin'],
+  variable: '--font-roboto-condensed',
+  display: 'swap',
+})
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://garageguys.repair'),
@@ -35,7 +48,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${roboto.variable} ${robotoCondensed.variable}`}>
       <body>{children}</body>
     </html>
   )

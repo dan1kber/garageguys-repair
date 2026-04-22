@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.garageguys.repair"
+        }
+      ],
+      "destination": "https://garageguys.repair/:path*",
+      "permanent": true
+    }
+  ]
+}

@@ -28,7 +28,14 @@
   3. `/sitemap.xml` and `/robots.txt` are accessible; production robots allows crawling; staging/preview robots blocks indexing
   4. `<link rel="canonical">` is present; Open Graph title, description, and image meta tags render correctly in a social link preview
   5. `curl` of the production URL returns fully rendered HTML — `app/page.tsx` contains no `"use client"` directive
-**Plans**: TBD
+**Plans**: 4 plans
+
+Plans:
+- [ ] 01-01-PLAN.md — Scaffold Next.js 15 + Tailwind v4 + lib/business.ts NAP data module
+- [ ] 01-02-PLAN.md — app/layout.tsx metadata (title, OG, canonical) + app/page.tsx JSON-LD
+- [ ] 01-03-PLAN.md — app/sitemap.ts + app/robots.ts (VERCEL_ENV gated)
+- [ ] 01-04-PLAN.md — OG image placeholder + vercel.json www redirect + phase verification
+
 **UI hint**: no
 
 ### Phase 2: Page Sections
@@ -74,7 +81,7 @@
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. SEO Foundation | 0/? | Not started | - |
+| 1. SEO Foundation | 0/4 | Not started | - |
 | 2. Page Sections | 0/? | Not started | - |
 | 3. Lead Capture & Notifications | 0/? | Not started | - |
 | 4. Performance Gate | 0/? | Not started | - |

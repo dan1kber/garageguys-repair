@@ -8,7 +8,7 @@ export const BUSINESS = {
   phoneDisplay: '(424) 666-4148',
   url: 'https://garageguys.repair',
   hours: {
-    spec: { opens: '00:00', closes: '23:59' },
+    spec: { opens: '00:00', closes: '23:59' }, // Schema.org 24/7 convention — intentional
     display: '24/7',
   },
   serviceCities: {

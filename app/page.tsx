@@ -17,20 +17,22 @@ const jsonLd = {
   name: BUSINESS.name,
   telephone: BUSINESS.phone,
   url: BUSINESS.url,
-  openingHoursSpecification: {
-    '@type': 'OpeningHoursSpecification',
-    dayOfWeek: [
-      'Monday',
-      'Tuesday',
-      'Wednesday',
-      'Thursday',
-      'Friday',
-      'Saturday',
-      'Sunday',
-    ],
-    opens: BUSINESS.hours.spec.opens,
-    closes: BUSINESS.hours.spec.closes,
-  },
+  openingHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: [
+        'Monday',
+        'Tuesday',
+        'Wednesday',
+        'Thursday',
+        'Friday',
+        'Saturday',
+        'Sunday',
+      ],
+      opens: BUSINESS.hours.spec.opens,
+      closes: BUSINESS.hours.spec.closes,
+    },
+  ],
   areaServed: ALL_SERVICE_CITIES.map((city) => ({
     '@type': 'City',
     name: city,

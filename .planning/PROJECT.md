@@ -39,6 +39,8 @@ A visitor lands, is immediately convinced this is the right company, and submits
 
 ## Context
 
+- **Domain**: `garageguys.repair` — keyword in the TLD strengthens local SEO signal
+- **Canonical URL**: `https://garageguys.repair` (non-www preferred)
 - **Market**: Highly competitive local service market in LA/OC — customers search "garage door repair near me" or city-specific terms and pick the first trusted result
 - **Primary acquisition**: Organic SEO — must rank for high-intent local keywords
 - **Target keywords**: "garage door repair Los Angeles", "garage door repair Orange County", "same-day garage door repair LA", "garage door installation Los Angeles", "emergency garage door repair Orange County"
@@ -60,6 +62,7 @@ A visitor lands, is immediately convinced this is the right company, and submits
 | Short 3-field form (name, phone, service type) | Minimize friction — company calls back for details | — Pending |
 | LocalBusiness JSON-LD schema | Required for local SEO ranking signals | — Pending |
 | Single landing page (not multi-page) | Focused conversion; easier to maintain for v1 | — Pending |
+| Domain: garageguys.repair | Keyword in TLD (.repair) strengthens local SEO signal; non-www canonical | — Pending |
 
 ## Evolution
 

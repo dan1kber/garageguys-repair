@@ -1,23 +1,23 @@
 // Server Component — no 'use client'
-// TRUST-01: 4.9 ★ (312 Google Reviews)
-// TRUST-03: Years in business badge
-// D-08: exact stat values; D-09: no license badge
 export default function TrustBar() {
   const items = [
-    { stat: '12+', label: 'Years In Business' },
-    { stat: '4.9 ★', label: '(312 Google Reviews)' },
-    { stat: 'Same-Day', label: 'Service Available' },
-    { stat: '24/7', label: 'Emergency Calls' },
+    { emoji: '🏆', stat: '12+', label: 'Years in Business' },
+    { emoji: '⭐', stat: '4.9', label: '312 Google Reviews' },
+    { emoji: '⚡', stat: 'Same-Day', label: 'Service Available' },
+    { emoji: '🛡️', stat: '24/7', label: 'Emergency Calls' },
   ]
 
   return (
-    <div className="bg-surface py-6">
+    <div className="bg-[#1a2744] border-y border-[#1e3a5f]">
       <div className="max-w-screen-xl mx-auto px-4 lg:px-8">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-[#1e3a5f]">
           {items.map((item) => (
-            <div key={item.stat} className="flex flex-col items-center text-center">
-              <span className="text-accent text-2xl font-bold font-heading">{item.stat}</span>
-              <span className="text-text-muted text-sm mt-1">{item.label}</span>
+            <div key={item.stat} className="flex items-center gap-3 py-5 px-6">
+              <span className="text-2xl">{item.emoji}</span>
+              <div>
+                <p className="font-heading text-xl font-bold text-[#f97316] leading-tight">{item.stat}</p>
+                <p className="text-xs text-[#64748b]">{item.label}</p>
+              </div>
             </div>
           ))}
         </div>

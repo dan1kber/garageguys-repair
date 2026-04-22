@@ -71,11 +71,11 @@ Plans:
 **Plans**: 6 plans
 
 Plans:
-- [ ] 03-01-PLAN.md — Human prerequisites: Resend domain verification (SPF/DKIM/DMARC) + Telegram bot setup
-- [ ] 03-02-PLAN.md — lib/lead-schema.ts (shared Zod schema) + .env.example
-- [ ] 03-03-PLAN.md — app/api/lead/route.ts (Route Handler: server validation + Resend + Telegram)
-- [ ] 03-04-PLAN.md — components/LeadForm.tsx (Client Component: 3-field form + validation + thank-you + GA4 event)
-- [ ] 03-05-PLAN.md — app/layout.tsx GA4 Script tags (afterInteractive)
+- [x] 03-01-PLAN.md — Human prerequisites: Resend domain verification (SPF/DKIM/DMARC) + Telegram bot setup
+- [x] 03-02-PLAN.md — lib/lead-schema.ts (shared Zod schema) + .env.example
+- [x] 03-03-PLAN.md — app/api/lead/route.ts (Route Handler: server validation + Resend + Telegram)
+- [x] 03-04-PLAN.md — components/LeadForm.tsx (Client Component: 3-field form + validation + thank-you + GA4 event)
+- [x] 03-05-PLAN.md — app/layout.tsx GA4 Script tags (afterInteractive)
 - [ ] 03-06-PLAN.md — components/HeroSection.tsx slot swap + human visual verification checkpoint
 
 **UI hint**: yes
@@ -99,7 +99,7 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. SEO Foundation | 4/4 | Complete | 2026-04-21 |
 | 2. Page Sections | 4/4 | Complete | 2026-04-22 |
-| 3. Lead Capture & Notifications | 0/6 | Not started | - |
+| 3. Lead Capture & Notifications | 5/6 | In Progress|  |
 | 4. Performance Gate | 0/? | Not started | - |
 
 ---

@@ -545,17 +545,15 @@ window.gtag?.('event', 'generate_lead', { service_type: data.serviceType })
 
 ---
 
-## Open Questions
+## Open Questions (RESOLVED)
 
-1. **Resend domain verification timing**
+1. **Resend domain verification timing** (RESOLVED)
    - What we know: DNS changes can take up to 48h to propagate
-   - What's unclear: Whether the domain is already registered with Resend
-   - Recommendation: Include a Wave 0 task to verify domain status in Resend dashboard; treat as a blocking dependency for EMAIL-01/02/03 test
+   - Resolution: Plan 03-01 Task 1 is a blocking Wave 0 human-action checkpoint — executor must verify domain status in Resend dashboard and complete SPF/DKIM/DMARC DNS records before proceeding. EMAIL-01/02/03 testing is gated on this task completing.
 
-2. **Telegram chat type**
+2. **Telegram chat type** (RESOLVED)
    - What we know: The owner wants Telegram notifications; bot token and chat ID env vars are planned
-   - What's unclear: Whether the target is a personal chat, group, or channel
-   - Recommendation: Include documentation in the plan for how to get the correct `chat_id` for each case
+   - Resolution: Plan 03-01 Task 2 documents all three `chat_id` formats (personal chat: positive integer, group: negative integer, channel: `@channelusername`). The `getUpdates` API endpoint surfaces the correct value. The Route Handler implementation works identically regardless of chat type.
 
 ---
 

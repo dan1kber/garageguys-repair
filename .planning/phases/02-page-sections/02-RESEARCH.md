@@ -656,22 +656,25 @@ function StarRating() {
 
 ---
 
-## Open Questions
+## Open Questions (RESOLVED)
 
 1. **Hero stock photo sourcing**
    - What we know: Must be sourced from Unsplash/Pexels free tier (D-05); landscape orientation; technician in work gear; good for dark overlay treatment
    - What's unclear: Execution agent needs to download and place `public/hero.jpg` — this is a manual step or requires the agent to identify a specific image URL
    - Recommendation: Planner should include an explicit task for downloading the hero image with a specific Unsplash URL. Suggested search: `https://unsplash.com/s/photos/garage-door-repair?orientation=landscape`. Example IDs that frequently appear in garage door searches: any landscape image of a technician with visible tools. Alternatively, use a solid dark gradient placeholder that is visually complete enough to validate layout, with a note to swap the real photo before launch.
+   - **RESOLVED:** Plan 02-02 Task 1 provides a specific Unsplash URL (`https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&q=85&fm=jpg`) with a fallback URL and curl download instructions.
 
 2. **Hover border-top on service cards**
    - What we know: UI-SPEC specifies `hover:border-t-2 hover:border-orange-500 transition-colors duration-150`
    - What's unclear: In Tailwind v4, `border-t-2` in a hover state may cause layout shift (adds 2px border that wasn't there before). Using `border-t-2 border-t-transparent` at rest + `hover:border-t-accent` avoids reflow.
    - Recommendation: Planner should specify the CLS-safe pattern: always have `border-t-2` on the card, transparent at rest, accent on hover.
+   - **RESOLVED:** Plan 02-03 Task 2 specifies `border-t-2 border-t-transparent hover:border-t-accent transition-colors duration-150` on all service cards — the CLS-safe always-on transparent border pattern.
 
 3. **`min-h-svh` browser support**
    - What we know: UI-SPEC specifies `min-h-svh` for hero section mobile height (small viewport unit)
    - What's unclear: `svh` (Small Viewport Height) has ~94% browser support as of 2024; older Android browsers may not support it
    - Recommendation: Use `min-h-svh` with a fallback: Tailwind v4 `min-h-screen` as baseline and `min-h-svh` as override. Or just use `min-h-screen` which has universal support — the difference is minor.
+   - **RESOLVED:** Plan 02-02 Task 2 uses `min-h-screen` (universal support) instead of `min-h-svh` — avoids the 6% unsupported browser edge case with no meaningful visual difference.
 
 ---
 

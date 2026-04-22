@@ -75,8 +75,8 @@ progress:
 
 ## Session Continuity
 
-**Last action**: Wave 2 complete — 01-02 (metadata/JSON-LD) + 01-03 (sitemap/robots) merged (2026-04-21)
-**Next action**: Execute 01-04-PLAN.md — OG image + vercel.json redirect (checkpoint, needs human review)
+**Last action**: 01-04 Task 1 complete — public/og-image.png (1200×630) + vercel.json (www→non-www 301 redirect) committed b77da1d (2026-04-21)
+**Next action**: Human review checkpoint — verify Phase 1 SEO end-to-end in browser + curl, then type "approved" to resume
 
 ### Phase Completion Log
 

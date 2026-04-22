@@ -1,5 +1,11 @@
 import type { Metadata } from 'next'
 import { BUSINESS, ALL_SERVICE_CITIES } from '@/lib/business'
+import HeroSection from '@/components/HeroSection'
+import TrustBar from '@/components/TrustBar'
+import ServicesSection from '@/components/ServicesSection'
+import ReviewsSection from '@/components/ReviewsSection'
+import ServiceAreaSection from '@/components/ServiceAreaSection'
+import StickyMobileCTABar from '@/components/StickyMobileCTABar'
 
 // Per D-11: page-level title override — renders as "Garage Door Repair in Los Angeles & Orange County | Garage Guys"
 export const metadata: Metadata = {
@@ -51,11 +57,12 @@ export default function Page() {
         }}
       />
       <main>
-        <p>Garage Guys — same-day garage door repair in LA &amp; Orange County.</p>
-        <p>
-          Call us:{' '}
-          <a href={`tel:${BUSINESS.phone}`}>{BUSINESS.phoneDisplay}</a>
-        </p>
+        <HeroSection />
+        <TrustBar />
+        <ServicesSection />
+        <ReviewsSection />
+        <ServiceAreaSection />
+        <StickyMobileCTABar />
       </main>
     </>
   )

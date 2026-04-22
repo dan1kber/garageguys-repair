@@ -68,7 +68,16 @@ Plans:
   3. After a successful submission, the form is replaced by an inline thank-you confirmation message
   4. The company receives an email from a verified company domain (not Gmail/Yahoo) containing the lead's name, phone, and service type; the sending domain has SPF, DKIM, and DMARC records configured; a Telegram message is also sent to the company bot with the same lead data
   5. A GA4 conversion event fires on successful form submission; Google Analytics is loaded via `next/script` with `strategy="afterInteractive"` and does not block page render
-**Plans**: TBD
+**Plans**: 6 plans
+
+Plans:
+- [ ] 03-01-PLAN.md — Human prerequisites: Resend domain verification (SPF/DKIM/DMARC) + Telegram bot setup
+- [ ] 03-02-PLAN.md — lib/lead-schema.ts (shared Zod schema) + .env.example
+- [ ] 03-03-PLAN.md — app/api/lead/route.ts (Route Handler: server validation + Resend + Telegram)
+- [ ] 03-04-PLAN.md — components/LeadForm.tsx (Client Component: 3-field form + validation + thank-you + GA4 event)
+- [ ] 03-05-PLAN.md — app/layout.tsx GA4 Script tags (afterInteractive)
+- [ ] 03-06-PLAN.md — components/HeroSection.tsx slot swap + human visual verification checkpoint
+
 **UI hint**: yes
 
 ### Phase 4: Performance Gate
@@ -90,7 +99,7 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. SEO Foundation | 4/4 | Complete | 2026-04-21 |
 | 2. Page Sections | 4/4 | Complete | 2026-04-22 |
-| 3. Lead Capture & Notifications | 0/? | Not started | - |
+| 3. Lead Capture & Notifications | 0/6 | Not started | - |
 | 4. Performance Gate | 0/? | Not started | - |
 
 ---

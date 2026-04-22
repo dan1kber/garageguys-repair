@@ -10,7 +10,7 @@
 ## Phases
 
 - [x] **Phase 1: SEO Foundation** - Scaffold Next.js project; wire all SEO infrastructure so every deploy is crawlable from day one
-- [ ] **Phase 2: Page Sections** - Build all visible static sections: hero, services, trust signals, service area, and mobile layout
+- [x] **Phase 2: Page Sections** - Build all visible static sections: hero, services, trust signals, service area, and mobile layout
 - [ ] **Phase 3: Lead Capture & Notifications** - Implement lead form with validation, email notification, and GA4 conversion tracking
 - [ ] **Phase 4: Performance Gate** - Audit Core Web Vitals, verify LCP and CLS targets, submit sitemap, pre-launch QA
 
@@ -51,10 +51,10 @@ Plans:
 **Plans**: 4 plans
 
 Plans:
-- [ ] 02-01-PLAN.md — CSS design tokens (globals.css) + Roboto/Roboto_Condensed font wiring (layout.tsx)
-- [ ] 02-02-PLAN.md — HeroSection component + public/hero.jpg stock photo sourcing
-- [ ] 02-03-PLAN.md — TrustBar, ServicesSection (6 cards), ReviewsSection, ServiceAreaSection, StickyMobileCTABar
-- [ ] 02-04-PLAN.md — page.tsx assembly + human visual verification checkpoint
+- [x] 02-01-PLAN.md — CSS design tokens (globals.css) + Roboto/Roboto_Condensed font wiring (layout.tsx)
+- [x] 02-02-PLAN.md — HeroSection component + public/hero.jpg stock photo sourcing
+- [x] 02-03-PLAN.md — TrustBar, ServicesSection (6 cards), ReviewsSection, ServiceAreaSection, StickyMobileCTABar
+- [x] 02-04-PLAN.md — page.tsx assembly + human visual verification checkpoint
 
 **UI hint**: yes
 
@@ -89,7 +89,7 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. SEO Foundation | 4/4 | Complete | 2026-04-21 |
-| 2. Page Sections | 0/4 | Not started | - |
+| 2. Page Sections | 4/4 | Complete | 2026-04-22 |
 | 3. Lead Capture & Notifications | 0/? | Not started | - |
 | 4. Performance Gate | 0/? | Not started | - |
 
@@ -105,22 +105,22 @@ Plans:
 | SEO-04 | Phase 1 | Pending |
 | SEO-05 | Phase 1 | Pending |
 | SEO-06 | Phase 1 | Pending |
-| CTA-01 | Phase 2 | Pending |
-| CTA-02 | Phase 2 | Pending |
-| CTA-03 | Phase 2 | Pending |
-| CTA-04 | Phase 2 | Pending |
-| SVC-01 | Phase 2 | Pending |
-| SVC-02 | Phase 2 | Pending |
-| SVC-03 | Phase 2 | Pending |
-| SVC-04 | Phase 2 | Pending |
-| SVC-05 | Phase 2 | Pending |
-| SVC-06 | Phase 2 | Pending |
-| TRUST-01 | Phase 2 | Pending |
-| TRUST-02 | Phase 2 | Pending |
-| TRUST-03 | Phase 2 | Pending |
-| TRUST-04 | Phase 2 | Pending |
-| PERF-03 | Phase 2 | Pending |
-| PERF-04 | Phase 2 | Pending |
+| CTA-01 | Phase 2 | Validated |
+| CTA-02 | Phase 2 | Validated |
+| CTA-03 | Phase 2 | Validated |
+| CTA-04 | Phase 2 | Validated |
+| SVC-01 | Phase 2 | Validated |
+| SVC-02 | Phase 2 | Validated |
+| SVC-03 | Phase 2 | Validated |
+| SVC-04 | Phase 2 | Validated |
+| SVC-05 | Phase 2 | Validated |
+| SVC-06 | Phase 2 | Validated |
+| TRUST-01 | Phase 2 | Validated |
+| TRUST-02 | Phase 2 | Validated |
+| TRUST-03 | Phase 2 | Validated |
+| TRUST-04 | Phase 2 | Override (D-09) |
+| PERF-03 | Phase 2 | Validated |
+| PERF-04 | Phase 2 | Validated |
 | FORM-01 | Phase 3 | Pending |
 | FORM-02 | Phase 3 | Pending |
 | FORM-03 | Phase 3 | Pending |

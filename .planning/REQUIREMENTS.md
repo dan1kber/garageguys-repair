@@ -13,26 +13,26 @@
 
 ### Hero & CTAs
 
-- [ ] **CTA-01**: H1 contains primary keyword ("Garage Door Repair in Los Angeles & Orange County") and is the first heading on the page
-- [ ] **CTA-02**: Sticky mobile CTA bar (full-width "Call Now" button with `tel:` link) appears after hero scroll on mobile viewports
-- [ ] **CTA-03**: Lead form is positioned in or immediately below the hero section (above the fold on desktop)
-- [ ] **CTA-04**: Hero image is optimized for LCP — served via `next/image` with `loading="eager"` and `fetchPriority="high"`
+- [x] **CTA-01**: H1 contains primary keyword ("Garage Door Repair in Los Angeles & Orange County") and is the first heading on the page
+- [x] **CTA-02**: Sticky mobile CTA bar (full-width "Call Now" button with `tel:` link) appears after hero scroll on mobile viewports
+- [x] **CTA-03**: Lead form is positioned in or immediately below the hero section (above the fold on desktop)
+- [x] **CTA-04**: Hero image is optimized for LCP — served via `next/image` with `loading="eager"` and `fetchPriority="high"`
 
 ### Services
 
-- [ ] **SVC-01**: Residential repair and spring/cable/panel replacement service card
-- [ ] **SVC-02**: New garage door installation (residential) service card
-- [ ] **SVC-03**: Garage door opener repair and installation service card
-- [ ] **SVC-04**: Commercial garage door service card
-- [ ] **SVC-05**: 24/7 emergency service card with prominent messaging
-- [ ] **SVC-06**: Service area section lists explicit LA and Orange County cities in server-rendered body text
+- [x] **SVC-01**: Residential repair and spring/cable/panel replacement service card
+- [x] **SVC-02**: New garage door installation (residential) service card
+- [x] **SVC-03**: Garage door opener repair and installation service card
+- [x] **SVC-04**: Commercial garage door service card
+- [x] **SVC-05**: 24/7 emergency service card with prominent messaging
+- [x] **SVC-06**: Service area section lists explicit LA and Orange County cities in server-rendered body text
 
 ### Trust & Social Proof
 
-- [ ] **TRUST-01**: Star rating and review count displayed (e.g. "4.9 ★ (312 Google Reviews)") — Google-attributed
-- [ ] **TRUST-02**: Three customer review excerpts with name, neighborhood, and specific problem/outcome format
-- [ ] **TRUST-03**: Years in business badge prominently displayed in trust bar
-- [ ] **TRUST-04**: "Licensed & Insured" badge; company's CA contractor license number displayed and verifiable
+- [x] **TRUST-01**: Star rating and review count displayed (e.g. "4.9 ★ (312 Google Reviews)") — Google-attributed
+- [x] **TRUST-02**: Three customer review excerpts with name, neighborhood, and specific problem/outcome format
+- [x] **TRUST-03**: Years in business badge prominently displayed in trust bar
+- [ ] **TRUST-04**: "Licensed & Insured" badge; company's CA contractor license number displayed and verifiable *(overridden by D-09 — license badge removed per user decision; trust conveyed via years-in-business + review count)*
 
 ### Lead Form
 
@@ -61,8 +61,8 @@
 
 - [ ] **PERF-01**: Lighthouse LCP < 2.5s on mobile
 - [ ] **PERF-02**: Lighthouse CLS < 0.1 (no layout shift from fonts or images)
-- [ ] **PERF-03**: Fonts loaded via `next/font` (eliminates external Google Fonts request and CLS)
-- [ ] **PERF-04**: Page is fully mobile-responsive at 375px viewport width
+- [x] **PERF-03**: Fonts loaded via `next/font` (eliminates external Google Fonts request and CLS)
+- [x] **PERF-04**: Page is fully mobile-responsive at 375px viewport width
 
 ---
 

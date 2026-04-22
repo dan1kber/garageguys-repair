@@ -44,11 +44,12 @@
 - [ ] **FORM-06**: Client-side Zod validation with error messages per field before submission
 - [ ] **FORM-07**: Server-side Zod validation in Route Handler before processing lead
 
-### Email Notification
+### Notifications
 
 - [ ] **EMAIL-01**: On form submit, company receives email with lead's name, phone, and service type
 - [ ] **EMAIL-02**: Email sent via Resend from a verified company domain (not Gmail/Yahoo)
 - [ ] **EMAIL-03**: Sending domain configured with SPF, DKIM, and DMARC records to ensure deliverability
+- [ ] **NOTIF-01**: On form submit, a Telegram message is sent to the company's Telegram bot with the lead's name, phone number, and service type (instant mobile notification via Telegram Bot API)
 
 ### Analytics & Tracking
 
@@ -126,6 +127,7 @@
 | EMAIL-01 | Phase 3 | Pending |
 | EMAIL-02 | Phase 3 | Pending |
 | EMAIL-03 | Phase 3 | Pending |
+| NOTIF-01 | Phase 3 | Pending |
 | ANALYTICS-01 | Phase 3 | Pending |
 | ANALYTICS-02 | Phase 3 | Pending |
 | PERF-01 | Phase 4 | Pending |

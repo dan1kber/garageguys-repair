@@ -2,8 +2,8 @@
 
 **Project:** Garage Door Co — LA & Orange County Landing Page
 **Granularity:** Coarse
-**Total v1 Requirements:** 37
-**Coverage:** 37/37 ✓
+**Total v1 Requirements:** 38
+**Coverage:** 38/38 ✓
 
 ---
 
@@ -47,12 +47,12 @@
 ### Phase 3: Lead Capture & Notifications
 **Goal**: A visitor can submit their name, phone, and service type; the form validates their input, the company receives an email from a verified domain, and the submission is tracked as a GA4 conversion event
 **Depends on**: Phase 2
-**Requirements**: FORM-01, FORM-02, FORM-03, FORM-04, FORM-05, FORM-06, FORM-07, EMAIL-01, EMAIL-02, EMAIL-03, ANALYTICS-01, ANALYTICS-02
+**Requirements**: FORM-01, FORM-02, FORM-03, FORM-04, FORM-05, FORM-06, FORM-07, EMAIL-01, EMAIL-02, EMAIL-03, NOTIF-01, ANALYTICS-01, ANALYTICS-02
 **Success Criteria** (what must be TRUE):
   1. The form has exactly 3 fields (full name, phone, service type dropdown) and a headline that says "Get a Free Estimate — We Call You Back Within 1 Hour"; the submit button label is action-oriented, not "Submit"
   2. Submitting with a missing or invalid field shows a per-field error message without a network request; a valid submission disables the button and shows a loading state
   3. After a successful submission, the form is replaced by an inline thank-you confirmation message
-  4. The company receives an email from a verified company domain (not Gmail/Yahoo) containing the lead's name, phone, and service type; the sending domain has SPF, DKIM, and DMARC records configured
+  4. The company receives an email from a verified company domain (not Gmail/Yahoo) containing the lead's name, phone, and service type; the sending domain has SPF, DKIM, and DMARC records configured; a Telegram message is also sent to the company bot with the same lead data
   5. A GA4 conversion event fires on successful form submission; Google Analytics is loaded via `next/script` with `strategy="afterInteractive"` and does not block page render
 **Plans**: TBD
 **UI hint**: yes
@@ -117,6 +117,7 @@
 | EMAIL-01 | Phase 3 | Pending |
 | EMAIL-02 | Phase 3 | Pending |
 | EMAIL-03 | Phase 3 | Pending |
+| NOTIF-01 | Phase 3 | Pending |
 | ANALYTICS-01 | Phase 3 | Pending |
 | ANALYTICS-02 | Phase 3 | Pending |
 | PERF-01 | Phase 4 | Pending |

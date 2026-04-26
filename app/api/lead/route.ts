@@ -18,7 +18,7 @@ export async function POST(request: Request) {
     return Response.json({ error: parsed.error.flatten() }, { status: 400 })
   }
 
-  const { name, phone, serviceType } = parsed.data
+  const { name, phone, serviceType, zip } = parsed.data
 
   // Pacific timestamp
   const timestamp = new Date().toLocaleString('en-US', {
@@ -44,7 +44,8 @@ export async function POST(request: Request) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           chat_id: chatId,
-          text: `🔔 New Lead\n\nName: ${name}\nPhone: ${phone}\nService: ${serviceType}\nTime: ${timestamp}`,
+          parse_mode: 'HTML',
+          text: `🔔 <b>New Lead</b>\n\n👤 <b>${name}</b>\n📞 <a href="tel:${phone}">${phone}</a>\n🔧 ${serviceType}\n📍 ZIP: ${zip}\n🕐 ${timestamp}`,
         }),
       }
     ).catch((err) => console.error('[telegram]', err))

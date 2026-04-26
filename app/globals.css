@@ -2,28 +2,25 @@
 
 /* Raw CSS variables — accessible anywhere via var() */
 :root {
-  --color-base: #0f172a;
-  --color-surface: #1e293b;
+  --color-base: #ffffff;
+  --color-surface: #f1f5f9;
   --color-accent: #f97316;
   --color-destructive: #ef4444;
-  --color-text-primary: #f8fafc;
-  --color-text-muted: #94a3b8;
+  --color-text-primary: #0f172a;
+  --color-text-muted: #64748b;
 }
 
-/* @theme registration — generates Tailwind utilities: bg-base, bg-surface, bg-accent,
-   text-text-primary, text-text-muted, text-accent, font-body, font-heading */
+/* @theme registration — generates Tailwind utilities */
 @theme {
-  --color-base: #0f172a;
-  --color-surface: #1e293b;
+  --color-base: #ffffff;
+  --color-surface: #f1f5f9;
   --color-accent: #f97316;
-  --color-text-primary: #f8fafc;
-  --color-text-muted: #94a3b8;
-  /* Font families wired to next/font CSS variables injected on <html> by layout.tsx */
-  --font-body: var(--font-roboto);
-  --font-heading: var(--font-roboto-condensed);
+  --color-text-primary: #0f172a;
+  --color-text-muted: #64748b;
+  --font-body: var(--font-space-grotesk);
+  --font-heading: var(--font-space-grotesk);
 }
 
-/* Always-dark theme — no system theme switching */
 body {
   background-color: var(--color-base);
   color: var(--color-text-primary);
@@ -32,4 +29,31 @@ body {
 
 h1, h2, h3 {
   font-family: var(--font-heading);
+}
+
+@keyframes cta-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(249,115,22,0.5); }
+  50% { box-shadow: 0 0 0 10px rgba(249,115,22,0); }
+}
+
+.cta-pulse {
+  animation: cta-pulse 2s ease-in-out infinite;
+}
+
+@keyframes wiggle {
+  0%, 80%, 100% { transform: rotate(0deg); }
+  85% { transform: rotate(-15deg); }
+  92% { transform: rotate(15deg); }
+}
+
+.phone-wiggle {
+  animation: wiggle 2s ease-in-out infinite;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
 }

@@ -24,9 +24,9 @@ export const BUSINESS = {
     oc: [
       'Anaheim',
       'Santa Ana',
+      'Garden Grove',
       'Irvine',
       'Huntington Beach',
-      'Garden Grove',
     ],
   },
 } as const

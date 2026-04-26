@@ -22,16 +22,20 @@ export default function ReviewsSection() {
   ]
 
   return (
-    <section className="bg-[#1a2744] py-16 lg:py-24">
+    <section className="bg-slate-50 py-12 lg:py-24">
       <div className="max-w-screen-xl mx-auto px-4 lg:px-8">
-        <div className="mb-12">
+        <div className="mb-8 lg:mb-12">
           <p className="text-[#f97316] text-xs font-bold uppercase tracking-[0.2em] mb-3">Social Proof</p>
-          <h2 className="font-heading text-3xl lg:text-4xl font-bold text-white">What Our Customers Say</h2>
+          <h2 className="font-heading text-3xl lg:text-4xl font-bold text-slate-900">What Our Customers Say</h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+        {/* Mobile: horizontal snap-scroll carousel. Desktop: 3-col grid */}
+        <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 lg:pb-0 -mx-4 px-4 lg:mx-0 lg:px-0 lg:grid lg:grid-cols-3 lg:overflow-visible scrollbar-hide">
           {reviews.map((review) => (
-            <div key={review.name} className="bg-[#0f172a] border border-[#1e3a5f] rounded-xl p-6 flex flex-col">
-              {/* Yellow stars — matching design kit */}
+            <div
+              key={review.name}
+              className="flex-none w-[80vw] sm:w-[60vw] lg:w-auto snap-start bg-white border border-slate-200 rounded-xl p-6 flex flex-col shadow-sm"
+            >
               <div aria-hidden="true" className="flex gap-0.5 mb-4">
                 {[1,2,3,4,5].map((i) => (
                   <svg key={i} width="18" height="18" viewBox="0 0 24 24" fill="#F5B800" aria-hidden="true">
@@ -39,22 +43,24 @@ export default function ReviewsSection() {
                   </svg>
                 ))}
               </div>
-              <blockquote className="text-[#cbd5e1] text-sm italic leading-relaxed flex-1 mb-5">
+              <blockquote className="text-slate-600 text-sm italic leading-relaxed flex-1 mb-5">
                 &ldquo;{review.quote}&rdquo;
               </blockquote>
-              {/* Reviewer with avatar initial circle */}
-              <div className="flex items-center gap-3 pt-4 border-t border-[#1e3a5f]">
+              <div className="flex items-center gap-3 pt-4 border-t border-slate-100">
                 <div className="w-9 h-9 rounded-full bg-[#f97316] flex items-center justify-center font-heading text-white font-bold text-base shrink-0">
                   {review.initial}
                 </div>
                 <div>
-                  <p className="text-white text-sm font-semibold leading-tight">{review.name}</p>
-                  <p className="text-[#64748b] text-xs">{review.neighborhood}</p>
+                  <p className="text-slate-900 text-sm font-semibold leading-tight">{review.name}</p>
+                  <p className="text-slate-400 text-xs">{review.neighborhood}</p>
                 </div>
               </div>
             </div>
           ))}
         </div>
+
+        {/* Swipe hint — mobile only */}
+        <p className="mt-3 text-center text-xs text-slate-400 lg:hidden">Swipe to see more →</p>
       </div>
     </section>
   )

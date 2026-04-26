@@ -22,6 +22,10 @@ export const leadSchema = z.object({
   serviceType: z.enum(SERVICE_OPTIONS, {
     error: 'Please select a service type.',
   }),
+  zip: z
+    .string()
+    .transform((val) => val.trim())
+    .pipe(z.string().regex(/^\d{5}$/, 'Please enter a valid 5-digit ZIP code.')),
 })
 
 export type LeadFormValues = z.input<typeof leadSchema>   // raw user input type
